@@ -1,0 +1,11 @@
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/string_sort.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/dictinary_sqr.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/vector.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker1.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker2.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker3.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker4.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker5.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker6.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker7.PNG)
+
