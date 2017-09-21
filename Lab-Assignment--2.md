@@ -19,6 +19,9 @@ Below is the code for Expense Tracker functionality. In this I have created 5 cl
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker2.PNG)
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker3.PNG)
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker4.PNG)
+
+Outputs:
+
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker5.PNG)
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker6.PNG)
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab2/Documentation/Expense_Tracker7.PNG)
