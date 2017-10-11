@@ -3,6 +3,8 @@
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab3/Documentation/LinearRegression3.PNG)
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab3/Documentation/LinearRegression4.PNG)
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab3/Documentation/SVM1.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab3/Documentation/K-Mean1.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Lab3/Documentation/K-Mean2.PNG)
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab3/Documentation/SVM2.PNG)
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab3/Documentation/NLP1.PNG)
 ![](https://github.com/Akshayvamshi/Python/blob/master/Lab3/Documentation/NLP2.PNG)
