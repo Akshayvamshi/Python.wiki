@@ -15,15 +15,24 @@ In this model we have taken the number epochs to be 100 and learning rate as 0.0
 We initialize the session and run it, we then define the function to minimize the loss for every epoch in the model and finally we predict the results of dependent variable.
 def predict(x_):
 	    return 1 * sess.run(predict_op, {x: x_})
+<br>
 ## Model predict
 	labels = predict(X_data)[:,0]
 
+<br>
 Finally we collect the data, results and label them on axes and plot the result of our model here we get our data plotted in two categories.
 
 ## Parameters in our Model:
 Learning rate: 0.01, No.of epochs: 100. 
 Weight W = tf.Variable(tf.zeros([2,1]))
 Bias b = tf.Variable([0.0])
-
+<br>
+## Output 
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab1/Documentation/LogisticReg-output.PNG)
+<br>
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab1/Documentation/Logistic_Regression.png)
+<br>
+# Conclusion:
+From results we can see that our model achieved accuracy of 90% after 40 epochs and remains consistent. Final accuracy after calculating for 100 epochs is 89.89% with model parameters as:
+Weight W = ([-3.10890937, 4.38813686], dtype=float32)
+Bias b = -1.994434.
