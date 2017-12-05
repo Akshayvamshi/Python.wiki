@@ -27,5 +27,6 @@ Command: python3 predict.py ./trained_results_directory/ new_data.file
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab2/Documentation/predict1.png)
 <br>
 Here based on the description i.e. type of crime committed it is classified into different categories.
+<br>
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab2/Documentation/predict2.png)
 
