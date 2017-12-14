@@ -25,10 +25,7 @@
 
 ## Comparion:
 
-Model Dataset	No.of Epoch	Accuracy	Loss	Rank
-CNN	IMDB	  2	        0.8696	       0.3115	 1
-LSTM	IMDB	  15	        0.8112	       1.0822	 3
-RNN	IMDB	  2	        0.8428	       0.3658	 2
+![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/Result.PNG)
 
 # Conclusion:
 From the above results we can conclude that CNN yields more accurate text classification for our IMDB dataset then RNN and LSTM in order.
