@@ -6,6 +6,7 @@
 
 # RNN:
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/RNN.PNG)
+## Output:
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/RNN.PNG)
 
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/RNN2.PNG)
@@ -13,13 +14,13 @@
 # LSTM:
 
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/LSTM.PNG)
-
+## Output:
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/LSTM2.PNG)
 
 # CNN:
 
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/CNN.PNG)
-<
+## Output:
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/CNN2.PNG)
 
 ## Comparion:
