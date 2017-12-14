@@ -2,7 +2,6 @@
 ## Implement the Text classification with LSTM model with new data set which is not used in class.
 ## Compare results of CNN, RNN and LSTM for text classification (same data set for 3 models for comparison) and describe, which model is best for text classification based on your results.
 
-<br>
 ## Dataset: IMDB
 <br>
 # RNN:
