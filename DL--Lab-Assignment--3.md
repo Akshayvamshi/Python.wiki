@@ -7,6 +7,7 @@
 <br>
 # RNN:
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/RNN.PNG)
+![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/RNN.PNG)
 <br>
 <br>
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/RNN2.PNG)
