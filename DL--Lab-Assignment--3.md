@@ -3,7 +3,7 @@
 ## Compare results of CNN, RNN and LSTM for text classification (same data set for 3 models for comparison) and describe, which model is best for text classification based on your results.
 
 <br>
-# Dataset: IMDB
+## Dataset: IMDB
 <br>
 # RNN:
 ![](https://github.com/Akshayvamshi/Python/blob/master/Deep-Learning/Lab3/Documentation/RNN.PNG)
